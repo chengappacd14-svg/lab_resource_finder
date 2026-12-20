@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/admin.css">
+</head>
+<body class="admin" data-page="reports">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><h1>Reports</h1></div>
+<section class="panel"><h2>Most borrowed equipment</h2><div class="table-wrap" id="usage"></div></section>
+<section class="panel"><h2>Borrowing history</h2>
+  <div class="filters"><select id="hStatus" aria-label="Filter by status"><option value="">All</option><option>Approved</option><option>Issued</option><option>Overdue</option><option>Returned</option></select></div>
+  <div class="table-wrap" id="history"></div></section>
+<section class="panel"><h2>Damaged items</h2><div class="table-wrap" id="damaged"></div></section>
+<section class="panel"><h2>Student feedback and issues</h2><div id="feedback"></div></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/admin.js"></script>
+</body>
+</html>

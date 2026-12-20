@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find equipment - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/student.css">
+</head>
+<body class="student" data-page="equipment">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><div><h1>Find equipment</h1><p>Search by name, or narrow down by category and laboratory.</p></div></div>
+<div class="filters">
+  <input id="search" type="search" placeholder="Search by name" aria-label="Search by name">
+  <select id="category" aria-label="Category"><option value="">All categories</option></select>
+  <select id="lab" aria-label="Laboratory"><option value="">All laboratories</option></select>
+</div>
+<div class="eq-grid" id="results"></div>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/student.js"></script>
+</body>
+</html>

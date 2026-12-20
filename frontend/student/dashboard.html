@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/student.css">
+</head>
+<body class="student" data-page="dashboard">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head welcome"><h1 id="welcome">Welcome</h1></div>
+<div class="cards" id="cards"></div>
+<section class="panel"><h2>Recent requests</h2><div class="table-wrap" id="recent"></div></section>
+<div class="grid-2">
+  <section class="panel" id="notifications"><div class="page-head" style="margin:0 0 .5rem"><h2>Notifications</h2><button class="btn btn-secondary btn-sm" id="markRead">Mark all as read</button></div><div id="notes"></div></section>
+  <section class="panel"><h2>Project ideas for what is in stock</h2><div id="ideas"></div></section>
+</div>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/student.js"></script>
+</body>
+</html>

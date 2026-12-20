@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Register people - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/login.css">
+</head>
+<body class="login">
+<section class="intro">
+  <div><span class="brand"><img src="../images/logo.svg" alt="">Lab Resource Finder</span></div>
+  <div>
+    <h1>Register students and admins.</h1>
+    <p>This page is private. Enter the registration key from your .env file, then add people one at a time. Start with an admin so someone can log in.</p>
+  </div>
+  <div><div class="stripe" aria-hidden="true"></div><small>Students will log in with their USN and date of birth. Admins use the username and password you set here.</small></div>
+</section>
+<section class="panel-side">
+  <form class="login-card" id="regForm" novalidate>
+    <h2>New account</h2>
+    <div id="error" role="alert" hidden></div>
+    <div class="field"><label for="key">Registration key</label><input id="key" type="password" autocomplete="off" required></div>
+    <div class="field"><label for="role">Role</label><select id="role"><option value="admin">Admin</option><option value="student">Student</option></select></div>
+    <div class="field"><label for="name">Full name</label><input id="name" required></div>
+    <div id="studentFields" hidden>
+      <div class="field"><label for="usn">USN</label><input id="usn" placeholder="1XX22CS001"></div>
+      <div class="field"><label for="dob">Date of birth</label><input id="dob" type="date"></div>
+    </div>
+    <div id="adminFields">
+      <div class="field"><label for="username">Username</label><input id="username" autocomplete="off"></div>
+      <div class="field"><label for="password">Password (6 or more characters)</label><input id="password" type="password" autocomplete="new-password"></div>
+    </div>
+    <button class="btn btn-primary" id="regBtn" type="submit">Register</button>
+    <div class="demo" id="done" aria-live="polite"></div>
+    <p class="demo"><a href="../login/login.html">Go to the login page</a></p>
+  </form>
+</section>
+<script src="../JS/api.js"></script>
+<script src="../JS/register.js"></script>
+</body>
+</html>

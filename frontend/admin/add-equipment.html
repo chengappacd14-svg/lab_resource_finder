@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add equipment - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/admin.css">
+</head>
+<body class="admin" data-page="addEquipment">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><h1 id="heading">Add equipment</h1></div>
+<section class="panel"><form id="equipForm" novalidate>
+  <div class="form-grid">
+    <div class="field"><label for="f_name">Name</label><input id="f_name" required></div>
+    <div class="field"><label for="f_category">Category</label><select id="f_category" required></select></div>
+    <div class="field"><label for="f_lab">Laboratory</label><input id="f_lab" required></div>
+    <div class="field"><label for="f_location">Location</label><input id="f_location" placeholder="Shelf, bench or room"></div>
+    <div class="field"><label for="f_totalQty">Total quantity</label><input id="f_totalQty" type="number" min="0" required></div>
+    <div class="field"><label for="f_availableQty">Available quantity</label><input id="f_availableQty" type="number" min="0" required></div>
+    <div class="field"><label for="f_status">Status</label><select id="f_status"><option>Available</option><option>Unavailable</option><option>Damaged</option><option>Under Maintenance</option></select></div>
+    <div class="field wide"><label for="f_description">Description</label><textarea id="f_description"></textarea></div>
+    <div class="field"><label for="f_image">Photo</label><input id="f_image" type="file" accept="image/*"></div>
+    <div class="field"><label for="f_manual">Manual or specifications (PDF)</label><input id="f_manual" type="file" accept="application/pdf"></div>
+  </div>
+  <p class="hint" id="current"></p>
+  <p class="error-text" id="formError" role="alert"></p>
+  <div class="form-actions"><button class="btn btn-primary" type="submit">Save equipment</button><a class="btn btn-secondary" href="equipment.html">Cancel</a></div>
+</form></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/admin.js"></script>
+</body>
+</html>

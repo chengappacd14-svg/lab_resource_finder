@@ -1,0 +1,11 @@
+/* Student pages: shared layout lives in base.css. This file sets the student look. */
+body.student {
+  --accent: var(--teal);
+  --nav-bg: var(--ink);
+  --side-bg: var(--surface);
+  --side-active-bg: var(--teal-soft);
+  --side-active-bar: var(--teal);
+}
+.welcome h1 { font-size: 2rem; }
+.idea { padding: .65rem 0; border-bottom: 1px solid var(--line); }
+.idea small { color: var(--muted); display: block; }

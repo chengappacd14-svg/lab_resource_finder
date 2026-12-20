@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin dashboard - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/admin.css">
+</head>
+<body class="admin" data-page="dashboard">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><div><h1>Dashboard</h1><p>What needs attention in the labs today.</p></div></div>
+<div class="cards" id="cards"></div>
+<section class="panel"><h2>Recent requests</h2><div class="table-wrap" id="recent"></div></section>
+<section class="panel"><h2>Low stock</h2><div class="table-wrap" id="lowStock"></div></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/admin.js"></script>
+</body>
+</html>

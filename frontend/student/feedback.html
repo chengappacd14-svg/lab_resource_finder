@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report an issue - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/student.css">
+</head>
+<body class="student" data-page="feedback">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><div><h1>Report an issue</h1><p>Tell the lab about a faulty item, a missing part or any other problem.</p></div></div>
+<section class="panel"><form id="feedbackForm">
+  <div class="form-grid">
+    <div class="field"><label for="equipment">Which equipment? (optional)</label><select id="equipment"><option value="">Not about one item</option></select></div>
+    <div class="field wide"><label for="message">What happened?</label><textarea id="message" required maxlength="1000"></textarea></div>
+  </div>
+  <div class="form-actions"><button class="btn btn-primary" type="submit">Send report</button></div>
+</form></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/student.js"></script>
+</body>
+</html>

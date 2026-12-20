@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/login.css">
+</head>
+<body class="login">
+<section class="intro">
+  <div><span class="brand"><img src="../images/logo.svg" alt="">Lab Resource Finder</span></div>
+  <div>
+    <h1>Find the kit. Book it. Build it.</h1>
+    <p>Search every laboratory's equipment, send a borrow request and track it until it is back on the shelf.</p>
+  </div>
+  <div><div class="stripe" aria-hidden="true"></div><small>Students log in with USN and date of birth. Admins use their username and password.</small></div>
+</section>
+<section class="panel-side">
+  <form class="login-card" id="loginForm" novalidate>
+    <h2>Log in</h2>
+    <div id="error" role="alert" hidden></div>
+    <div class="field"><label for="role">I am a</label>
+      <select id="role"><option value="student">Student</option><option value="admin">Admin</option></select></div>
+    <div id="studentFields">
+      <div class="field"><label for="usn">USN</label><input id="usn" autocomplete="username" placeholder="1XX21CS001"></div>
+      <div class="field"><label for="dob">Date of birth</label><input id="dob" type="date"></div>
+    </div>
+    <div id="adminFields" hidden>
+      <div class="field"><label for="username">Username</label><input id="username" autocomplete="username"></div>
+      <div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password"></div>
+    </div>
+    <button class="btn btn-primary" id="loginBtn" type="submit">Log in</button>
+    <p class="demo">No account yet? Your lab admin registers students and admins.</p>
+  </form>
+</section>
+<script src="../JS/api.js"></script>
+<script src="../JS/login.js"></script>
+</body>
+</html>

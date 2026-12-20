@@ -1,0 +1,22 @@
+# Optional: lets Render set the service up from this repo (New > Blueprint).
+# You can also create a Web Service by hand with the same settings.
+services:
+  - type: web
+    name: lab-resource-finder
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: REGISTRATION_KEY
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 1d
+      - key: MAX_BORROW_DAYS
+        value: "14"
+      - key: LOW_STOCK_THRESHOLD
+        value: "2"

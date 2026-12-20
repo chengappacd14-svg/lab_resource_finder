@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrowing history - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/student.css">
+</head>
+<body class="student" data-page="history">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><div><h1>Borrowing history</h1><p>Items issued to you. Overdue items are highlighted in red.</p></div></div>
+<div class="filters">
+  <select id="status" aria-label="Status"><option value="">All statuses</option><option>Issued</option><option>Overdue</option><option>Returned</option></select>
+  <input id="from" type="date" aria-label="Borrowed from">
+  <input id="to" type="date" aria-label="Borrowed until">
+</div>
+<section class="panel"><div class="table-wrap" id="table"></div></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/student.js"></script>
+</body>
+</html>

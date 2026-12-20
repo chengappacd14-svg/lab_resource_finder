@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipment details - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/student.css">
+</head>
+<body class="student" data-page="details">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<p><a href="equipment.html">Back to equipment</a></p>
+<section class="panel"><div class="detail" id="detail"></div></section>
+<section class="panel"><h2>Request this equipment</h2>
+<form id="requestForm" novalidate>
+  <div class="form-grid">
+    <div class="field"><label for="borrowDate">Borrow date</label><input id="borrowDate" type="date" required></div>
+    <div class="field"><label for="returnDate">Return date</label><input id="returnDate" type="date" required></div>
+    <div class="field"><label for="quantity">Quantity</label><input id="quantity" type="number" min="1" value="1" required></div>
+  </div>
+  <p class="hint" id="maxDays"></p>
+  <p class="error-text" id="formError" role="alert"></p>
+  <p class="error-text" id="blocked"></p>
+  <div class="form-actions"><button class="btn btn-primary" type="submit">Send request</button></div>
+</form></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/student.js"></script>
+</body>
+</html>

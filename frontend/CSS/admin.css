@@ -1,0 +1,14 @@
+/* Admin pages: same layout as the student side, with a darker sidebar so the two roles never get mixed up. */
+body.admin {
+  --accent: #14525b;
+  --nav-bg: #0e171c;
+  --side-bg: #1c2d35;
+  --side-ink: #e8eeee;
+  --side-active-bg: rgba(244, 180, 0, .16);
+  --side-active-bar: var(--caution);
+}
+.sidebar a:hover { background: rgba(255,255,255,.07); }
+.sidebar a.active:hover { background: var(--side-active-bg); }
+.inline-form { display: flex; gap: .6rem; flex-wrap: wrap; align-items: flex-end; margin-bottom: 1rem; }
+.inline-form .field { flex: 1 1 200px; }
+.sub-note { color: var(--muted); font-size: .88rem; }

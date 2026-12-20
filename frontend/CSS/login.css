@@ -1,0 +1,21 @@
+/* Login page: split layout. Shared tokens come from base.css. */
+body.login { background: var(--ink); min-height: 100vh; display: grid; grid-template-columns: 1.1fr 1fr; }
+.stripe { height: 14px; background: repeating-linear-gradient(-45deg, var(--caution) 0 18px, var(--ink) 18px 36px); }
+.intro { color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: 3rem 3.5rem 2rem; }
+.intro .brand { font-size: 1.2rem; }
+.intro h1 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.02; max-width: 12ch; margin-bottom: 1rem; }
+.intro p { max-width: 38ch; color: #b9c7c9; font-size: 1.05rem; }
+.intro small { color: #7f9296; }
+.panel-side { background: var(--bench); display: flex; flex-direction: column; justify-content: center; padding: 3rem 3.5rem; }
+.login-card { width: min(400px, 100%); margin: 0 auto; }
+.login-card h2 { font-size: 1.6rem; margin-bottom: 1.25rem; }
+.login-card .field { margin-bottom: 1rem; }
+.login-card .btn { width: 100%; padding: .7rem 1rem; }
+#error { background: var(--danger-soft); color: #8d2323; padding: .6rem .8rem; border-radius: var(--radius); margin-bottom: 1rem; }
+.demo { margin-top: 1.5rem; color: var(--muted); font-size: .85rem; }
+@media (max-width: 860px) {
+  body.login { grid-template-columns: 1fr; }
+  .intro { padding: 1.5rem; gap: 1.5rem; }
+  .intro h1 { font-size: 2.2rem; }
+  .panel-side { padding: 2rem 1.5rem; }
+}

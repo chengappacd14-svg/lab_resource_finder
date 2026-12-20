@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maintenance - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/admin.css">
+</head>
+<body class="admin" data-page="maintenance">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><div><h1>Maintenance</h1><p>Service dates and repair status. In Progress marks the item as under maintenance.</p></div></div>
+<section class="panel"><form id="mForm"><div class="form-grid">
+  <div class="field"><label for="m_equipment">Equipment</label><select id="m_equipment" required></select></div>
+  <div class="field"><label for="m_date">Service date</label><input id="m_date" type="date" required></div>
+  <div class="field"><label for="m_status">Status</label><select id="m_status"><option>Scheduled</option><option>In Progress</option><option>Completed</option></select></div>
+  <div class="field wide"><label for="m_desc">Work to be done</label><input id="m_desc"></div>
+</div><div class="form-actions"><button class="btn btn-primary" type="submit">Save record</button></div></form></section>
+<section class="panel"><div class="table-wrap" id="table"></div></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/admin.js"></script>
+</body>
+</html>

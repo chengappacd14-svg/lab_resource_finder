@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register users - Lab Resource Finder</title>
+<link rel="icon" href="../images/logo.svg">
+<link rel="stylesheet" href="../CSS/base.css">
+<link rel="stylesheet" href="../CSS/admin.css">
+</head>
+<body class="admin" data-page="users">
+<header id="navbar" class="navbar"></header>
+<div class="layout">
+<aside id="sidebar" class="sidebar" aria-label="Main menu"></aside>
+<main class="content">
+<div class="page-head"><div><h1>Register users</h1><p>Add students and admins who can log in. Students log in with USN and date of birth.</p></div></div>
+
+<section class="panel"><h2>Register one person</h2>
+<form id="userForm" novalidate>
+  <div class="form-grid">
+    <div class="field"><label for="u_role">Role</label><select id="u_role"><option value="student">Student</option><option value="admin">Admin</option></select></div>
+    <div class="field"><label for="u_name">Full name</label><input id="u_name" required></div>
+  </div>
+  <div class="form-grid" id="u_student" style="margin-top:1rem">
+    <div class="field"><label for="u_usn">USN</label><input id="u_usn" placeholder="1XX22CS001"></div>
+    <div class="field"><label for="u_dob">Date of birth</label><input id="u_dob" type="date"></div>
+  </div>
+  <div class="form-grid" id="u_admin" style="margin-top:1rem" hidden>
+    <div class="field"><label for="u_username">Username</label><input id="u_username" autocomplete="off"></div>
+    <div class="field"><label for="u_password">Password (6 or more characters)</label><input id="u_password" type="password" autocomplete="new-password"></div>
+  </div>
+  <div class="form-actions"><button class="btn btn-primary" type="submit">Register</button></div>
+</form></section>
+
+<section class="panel"><h2>Add many students from a CSV</h2>
+<p class="hint">One student per line: <code>name,usn,dob</code>. Dates can be 2003-05-14 or 14-05-2003. A header row is fine. Up to 300 at a time.</p>
+<div class="form-grid">
+  <div class="field"><label for="csvFile">Upload a .csv file</label><input id="csvFile" type="file" accept=".csv,text/csv,text/plain"></div>
+  <div class="field wide"><label for="csvText">Or paste the rows here</label><textarea id="csvText" placeholder="Asha Rao,1XX22CS001,2003-05-14"></textarea></div>
+</div>
+<div class="form-actions"><button class="btn btn-primary" id="bulkBtn" type="button">Add students</button></div>
+<div id="bulkResult"></div></section>
+
+<section class="panel"><div class="page-head" style="margin-bottom:.5rem"><h2>Registered users</h2><span class="hint" id="count"></span></div>
+<div class="filters">
+  <input id="fSearch" type="search" placeholder="Search by name, USN or username" aria-label="Search users">
+  <select id="fRole" aria-label="Filter by role"><option value="">Students and admins</option><option value="student">Students</option><option value="admin">Admins</option></select>
+</div>
+<div class="table-wrap" id="table"></div></section>
+</main>
+</div>
+<script src="../JS/api.js"></script>
+<script src="../JS/admin.js"></script>
+</body>
+</html>
